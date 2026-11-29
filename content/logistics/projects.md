@@ -59,7 +59,7 @@ Here's the environment in which your robot will be operating. It has been constr
 
 You can slide your robot over the end of the gantry. If you remove the tennis balls to do so, please replace them, so nobody gets gouged.
 
-![gantry clear zone](/img/gantry-clear-zone.png)
+![gantry clear zone](/img/gantry-clear-zone-v2.png)
 
 ### Payload specifications ###
 
