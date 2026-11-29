@@ -599,7 +599,7 @@ After you build the circuit, use your multimeter to measure the op amp's output 
 
 ## 35. Project 5 planning, Q & A (Class 22 and 23)
 
-(a) Discuss these Project 5 planning questions with your team: https://tufts.box.com/s/hlqcn23zkwx6yiuc023vse852xru5tlf
+(a) Discuss the Project 5 planning questions with your team: https://tufts.box.com/s/5f51nkdrad3bjuqgnf9fsayk131at0b3
 
 (b) Use this [shared doc](https://tinyurl.com/ME30questiondoc) to post questions about Project 5.
 
