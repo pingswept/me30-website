@@ -636,7 +636,7 @@ An oscilloscope is a tool for measuring electrical signals, like a multimeter, b
 (3) Use the oscilloscope simulator to represent what the signal will look like on the scope at i = 5. You’ll need to adjust both the signal generator (the instrument in the top half of the screen) and the scope settings.
 https://www.pzdsp.com/elab/virtual_oscilloscope.html
 
-## 37. ME 30 career connections and Project 6 planning (Class 26)
+## 37. ME 30 career connections and P5 stage 2 Q & A (Class 26)
 
 
 
