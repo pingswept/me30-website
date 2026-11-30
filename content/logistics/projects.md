@@ -37,9 +37,9 @@ Project 5 has 2 stages. In the first stage, you and your team build a robot that
 
 ## Requirements for project 5
 
-**Stage 1 due date: Tuesday, December 10, 11:59 PM**
+**Stage 1 due date: Tuesday, December 8, 11:59 PM**
 
-**Stage 2 due date: Friday, December 18, 5:00 PM**
+**Stage 2 due date: Friday, December 18, 4:00 PM**
 
 This is a relatively constrained project compared to the vast open field of P4. Your task is to build a robot that can drive back and forth along a rail while carrying a payload, controlled remotely by you.
 
