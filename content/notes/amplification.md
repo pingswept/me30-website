@@ -115,6 +115,7 @@ We'll use the [LM358 op-amp](https://www.ti.com/lit/gpn/lm358), which has the pi
 - The OUT1 pin is the same as V<sub>out</sub>.
 - V+ and V- are where you connect 12 V and ground.
 - To get the signal from the Adafruit load cell to be detectable within the KB2040's input range of 0 to 3.3 V, we want our amplifier circuit to provide a gain of 500. So use R<sub>big</sub> = 500k Ω and R<sub>big</sub> = 1k Ω.
+- We'll use a 3.3 V Zener diode wired in the reverse-bias direction to shunt off extra voltage beyond 3.3 V. The black band of the Zener diode should point towards V<sub>out</sub>, and the orange portion should point towards ground.
 
 ![LM358 pinout diagram](/img/LM358pinout.JPG)
 
@@ -126,4 +127,4 @@ After you build the circuit, use your multimeter to measure the op amp's output 
 
 The reason the output maxes out at 3.3 V, even if you press very forcefully on the load cell, is the [Zener diode](https://www.newark.com/onsemi/1n4728a/z-diode-single-3-3v-1w-do-41-do/dp/18C8944), which (when wired in the reverse-bias direction, as shown here) shunts off extra voltage beyond 3.3 V.
 
-The black band of the Zener diode should point towards V_{out}, and the orange portion should point towards ground.
+The black band of the Zener diode should point towards V<sub>out</sub>, and the orange portion should point towards ground.
