@@ -603,7 +603,7 @@ After you build the circuit, use your multimeter to measure the op amp's output 
 
 (b) Use this [shared doc](https://tinyurl.com/ME30questiondoc) to post questions about Project 5.
 
-## 36. Oscilloscopes and PWM signals (Class 23)
+## 36. Oscilloscopes and PWM signals (Class 24)
 
 Consider the following Python code, which powers pin 12 on a Raspberry Pi with the pulse-width modulation (PWM) protocol. The goal of this code is to gradually increase the speed of a motor, 2 seconds per speed increment, until it is running at full speed.
 
