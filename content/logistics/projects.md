@@ -74,7 +74,7 @@ This is a relatively constrained project compared to the vast open field of P4. 
 
 Here's the environment in which your robot will be operating. It has been constructed in Nolop. Here's a [CAD model of the gantry](https://cad.onshape.com/documents/94eec8a77f6cdae5a111b72c/w/84b895c9835ae482d7d05d25/e/d4471004a66d743ab06c8ed9?renderMode=0&uiState=6b1074dacd16ff5eed48fcf4).
 
-![gantry for your robot](/img/p5-gantry.png)
+![gantry for your robot](/img/p5-gantry-maze-2026.png)
 
 You can slide your robot over the end of the gantry. If you remove the tennis balls to do so, please replace them, so nobody gets gouged.
 
