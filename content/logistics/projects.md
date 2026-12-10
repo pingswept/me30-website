@@ -43,15 +43,34 @@ Project 5 has 2 stages. In the first stage, you and your team build a robot that
 
 This is a relatively constrained project compared to the vast open field of P4. Your task is to build a robot that can drive back and forth along a rail while carrying a payload, controlled remotely by you.
 
+### Requirements for all stages ###
 * Your robot should fit in a cube 50 cm on a side.
 * Your robot should be able to carry a hefty payload (max 1kg), as shown in the diagram below. In the second stage, your robot will need to be able to lift and lower the payload 1.2 m on its own.
 * (Your robot will never need to grasp the payload. You can use a simple hook that you attach to the payload by hand. Adding a remote gripper to this would be too complex.)
 * Your robot should be able to drive along the rail while carrying the payload. Specifically, it should not tip over or fall off the rail.
-* This is a tricky requirement: for **stage 2**, your robot will need to measure the mass of the payload it is carrying, using a [load cell](http://andnowforelectronics.com/notes/amplification/). For **stage 1**, you need only to include the load cell in your lifting mechanism; you don't have to connect it yet. (For stage 1, it's okay if your lifting mechanism isn't working yet. You can attach the payload manually to your robot.)
 * You should not touch your robot during its adventures. This probably means that your robot should be remote controlled.
 * You should not use an RC car controller. This probably means that your robot should be controlled through wifi to your Raspberry Pi from a laptop or phone.
 * Your robot cannot fly. (We don't have the space to test drones safely, unfortunately.)
 * Note: It would be a good idea to focus on making your robot drive effectively before you worry about any higher level mechanics or control through the internet.
+
+### Stage 1 requirements ###
+
+* Include the load cell in your lifting mechanism; you don't have to connect it yet. (For stage 1, it's okay if your lifting mechanism isn't working yet. You can attach the payload manually to your robot.)
+
+### Stage 2 requirements ###
+
+* Your robot will drive to pick up a weight with another team (0.8, 1.4, 2kg).
+* Your robot will determine in which of three weight categories it fits and collaboratively maneuver it through the maze shown below to the correct destination.
+* Each robot will carry roughly half the weight, so your individual weight categories are 0.4, 0.7, and 1 kg
+* The payload is 6 feet long; the two gantries are 4 feet apart.
+
+### What’s new for P5 stage 2 ###
+
+* Functioning load cell/op-amp determines category of weight
+* KB2040 communicates category of weight
+* System to lift and lower weight
+* Collaboratively place weight in the correct spot on the beam
+* Teams not assigned, just whoever is there on your demo time
 
 Here's the environment in which your robot will be operating. It has been constructed in Nolop. Here's a [CAD model of the gantry](https://cad.onshape.com/documents/94eec8a77f6cdae5a111b72c/w/84b895c9835ae482d7d05d25/e/d4471004a66d743ab06c8ed9?renderMode=0&uiState=6b1074dacd16ff5eed48fcf4).
 
