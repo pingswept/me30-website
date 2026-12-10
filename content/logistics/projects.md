@@ -69,8 +69,8 @@ This is a relatively constrained project compared to the vast open field of P4. 
 * Functioning load cell/op-amp determines category of weight
 * KB2040 communicates category of weight
 * System to lift and lower weight
-* Collaboratively place weight in the correct spot on the beam
-* Teams not assigned, just whoever is there on your demo time
+* Collaboratively place weight in the correct spot in the maze
+* Pairs of teams are not assigned. Your robot should work with whatever other team's robot is there at your demo time. It is not a strict requirement, but you should try to make your robot work well with others.
 
 Here's the environment in which your robot will be operating. It has been constructed in Nolop. Here's a [CAD model of the gantry](https://cad.onshape.com/documents/94eec8a77f6cdae5a111b72c/w/84b895c9835ae482d7d05d25/e/d4471004a66d743ab06c8ed9?renderMode=0&uiState=6b1074dacd16ff5eed48fcf4).
 
