@@ -8,7 +8,7 @@ draft: false
 ME 30, Electronics & Controls I
 
 ## Office hours for Project 5, week of Dec. 14
-* Monday, Dec. 14: TA Kira 3-6pm, Zosia 4:30-6:30pm, TA Yabo 6:30-8:30pm
+* Monday, Dec. 14: TA Kira 3-6pm, Zosia 4:30-6:30pm
 * Tuesday, Dec. 15: Kristen 9-10am, TA Kira 3-6pm
 * Wed., Dec. 16: LA Jude 11am-1pm, TA Jazz 5-7pm
 * Thu., Dec. 17: LA Allison 12-2pm (during demos)
