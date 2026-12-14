@@ -10,8 +10,9 @@ ME 30, Electronics & Controls I
 ## Office hours for Project 5, week of Dec. 14
 * Monday, Dec. 14: TA Kira 3-6pm, Zosia 4:30-6:30pm, TA Yabo 6:30-8:30pm
 * Tuesday, Dec. 15: Kristen 9-10am, TA Kira 3-6pm
-* Wed., Dec. 16: LA Jude 11a-12p, TA Jazz 5-7pm
-
+* Wed., Dec. 16: LA Jude 11am-1pm, TA Jazz 5-7pm
+* Thu., Dec. 17: LA Allison 12-2pm (during demos)
+* Fri., Dec. 18: TA Jazz 12-2pm (during demos)
 * Brandon: is usually in Nolop 9 AM to 5 PM, unless he's teaching class or in a meeting, or it's a weekend
 
 
