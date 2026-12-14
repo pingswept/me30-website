@@ -7,15 +7,13 @@ draft: false
 
 ME 30, Electronics & Controls I
 
-## Office hours 
+## Office hours for Project 5, week of Dec. 14
+* Monday, Dec. 14: TA Kira 3-6pm, Zosia 4:30-6:30pm, TA Yabo 6:30-8:30pm
+* Tuesday, Dec. 15: Kristen 9-10am, TA Kira 3-6pm
+* Wed., Dec. 16: LA Jude 11a-12p, TA Jazz 5-7pm
 
-* Kristen, 2-4pm Fridays in Nolop, except Oct. 23, which is 2-3pm only
 * Brandon: is usually in Nolop 9 AM to 5 PM, unless he's teaching class or in a meeting, or it's a weekend
-* Zosia: 4:30-6:30pm Mondays in Nolop
 
-TA office hours:
-* Kira Grossman: Mondays and Tuesdays, 3-6 PM, and Thursdays, 10:20 AM - 1:20 PM in Nolop
-* Yabo: 6:30-8:30pm Mondays in Nolop
 
 ## Course description
 
